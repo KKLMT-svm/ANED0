@@ -1,0 +1,19 @@
+Use HTTPS in production
+
+Store JWT securely (HttpOnly cookies for web apps)
+
+Implement rate limiting
+
+Add password strength validation
+
+Use environment variables for sensitive data
+
+Implement refresh tokens for better security
+
+Add request validation using libraries like Joi or express-validator
+
+helmet
+
+segurança do tiny mce
+
+Make gmail encryted
